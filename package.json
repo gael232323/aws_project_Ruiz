@@ -1,0 +1,21 @@
+{
+  "name": "aws_project_ruiz",
+  "version": "1.0.0",
+  "description": "proyeto final aws Ruiz",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "body-parser": "^2.4.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongodb": "^7.9.1",
+    "morgan": "^1.12.1",
+    "nodemon": "^3.1.14"
+  }
+}
